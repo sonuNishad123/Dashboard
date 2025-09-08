@@ -1,0 +1,76 @@
+<div class="app-container">
+  <div class="sidebar">
+    <!-- Logo -->
+    <div class="logo">
+      <i class="fas fa-shopping-bag"></i>
+      <span class="title" style="margin-left: 30px">Machine Learning</span>
+    </div>
+
+    <!-- User Profile -->
+    <div class="profile">
+      <img src="assets/profile.png" alt="user" />
+      <h4>Sonu Nishad</h4>
+      <p>Frontend Developer</p>
+    </div>
+
+    <!-- Menu -->
+    <ul class="menu">
+      <li>
+        <a routerLink="/sidebar/dashboard" routerLinkActive="active">
+          <i class="fas fa-th-large"></i> Dashboard
+        </a>
+      </li>
+      <li>
+        <a routerLink="/sidebar/products" routerLinkActive="active">
+          <i class="fas fa-box"></i> Products
+        </a>
+      </li>
+      <li>
+        <a routerLink="/sidebar/categories" routerLinkActive="active">
+          <i class="fas fa-list"></i> Categories
+        </a>
+      </li>
+      <li>
+        <a routerLink="/sidebar/orders" routerLinkActive="active">
+          <i class="fas fa-file-invoice"></i> Orders
+        </a>
+      </li>
+      <li>
+        <a routerLink="/sidebar/customers" routerLinkActive="active">
+          <i class="fas fa-users"></i> Customers
+        </a>
+      </li>
+      <li>
+        <a routerLink="/sidebar/sales" routerLinkActive="active">
+          <i class="fas fa-gift"></i> Sales Offers
+        </a>
+      </li>
+      <li>
+        <a routerLink="/sidebar/dealership" routerLinkActive="active">
+          <i class="fas fa-chart-pie"></i> Dealership
+        </a>
+      </li>
+      <li>
+        <a routerLink="/sidebar/locations" routerLinkActive="active">
+          <i class="fas fa-map-marker-alt"></i> Locations
+        </a>
+      </li>
+    </ul>
+
+    <!-- Bottom Section -->
+    <div class="bottom-menu">
+      <li>
+        <a routerLink="/sidebar/settings" routerLinkActive="active">
+          <i class="fas fa-cog"></i> Settings
+        </a>
+      </li>
+      <li (click)="logout()">
+        <i class="fas fa-sign-out-alt"></i> <a routerLink="/login">Log Out</a>
+      </li>
+    </div>
+  </div>
+
+  <div class="main-content">
+    <router-outlet></router-outlet>
+  </div>
+</div>

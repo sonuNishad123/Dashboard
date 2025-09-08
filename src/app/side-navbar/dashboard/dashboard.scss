@@ -1,0 +1,114 @@
+.dashboard-container {
+  padding: 20px;
+  font-family: Arial, sans-serif;
+
+  h2 {
+    margin-bottom: 20px;
+  }
+
+  .dashboard-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+  }
+
+  .card {
+    background: #fff;
+    border-radius: 10px;
+    padding: 15px;
+    box-shadow: 0px 2px 6px rgba(0, 0, 0, 0.15);
+
+    h3 {
+      font-size: 16px;
+      margin-bottom: 10px;
+    }
+
+    .btn-group {
+      margin-top: 10px;
+      display: flex;
+      gap: 8px;
+    }
+  }
+
+  .center {
+    text-align: center;
+  }
+
+  .big-number {
+    font-size: 32px;
+    font-weight: bold;
+  }
+
+  /* Dummy chart placeholders */
+  .donut-chart,
+  .circle-chart,
+  .pie-chart {
+    height: 150px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #f3f3f3;
+    border-radius: 50%;
+    font-size: 14px;
+    font-weight: bold;
+  }
+
+  .circle-chart.passed {
+    background: #48c774;
+    color: white;
+  }
+
+  .pie-chart {
+    flex-direction: column;
+    border-radius: 8px;
+    background: #f8f9fa;
+
+    .slice {
+      padding: 5px;
+      margin: 3px 0;
+      border-radius: 4px;
+      font-size: 13px;
+
+      &.server {
+        background: #f28b82;
+      }
+      &.data {
+        background: #fbbc04;
+      }
+      &.genuine {
+        background: #34a853;
+        color: white;
+      }
+    }
+  }
+
+  .table-container {
+    margin-top: 25px;
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 10px;
+
+      th,
+      td {
+        border: 1px solid #ddd;
+        padding: 10px;
+        text-align: left;
+      }
+
+      th {
+        background: #f3f3f3;
+      }
+    }
+
+    .btn.export {
+      background: #3273dc;
+      color: white;
+      padding: 6px 12px;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+  }
+}

@@ -1,0 +1,94 @@
+<div class="dashboard-container">
+  <h2>Automation Test Execution Dashboard</h2>
+
+  <div class="dashboard-grid">
+    <!-- Feature Wise Status -->
+    <div class="card">
+      <label for="featureSelect">Feature wise status</label>
+      <select id="featureSelect">
+        <option>Select...</option>
+        <option>Feature A</option>
+        <option>Feature B</option>
+      </select>
+      <div class="btn-group">
+        <button class="btn apply">Apply changes</button>
+        <button class="btn cancel">Cancel changes</button>
+        <button class="btn clear">Clear form</button>
+      </div>
+    </div>
+
+    <!-- Total Tests -->
+    <div class="card center">
+      <h3>Total Tests</h3>
+      <p class="big-number">1</p>
+      <span>Testcases</span>
+    </div>
+
+    <div class="card center">
+      <h3>Failed Tests</h3>
+      <p class="big-number">2</p>
+      <span>Testcases</span>
+    </div>
+
+    <!-- Test Execution Status Split -->
+    <div class="card center">
+      <h3>Test Execution Status Split</h3>
+      <div class="donut-chart">
+        <p>PASSED<br /><strong>1 Tests</strong></p>
+      </div>
+    </div>
+
+    <!-- Test Execution Status Percentage -->
+    <div class="card center">
+      <h3>Test Execution Status Percentage</h3>
+      <div class="circle-chart passed">PASSED 100%</div>
+    </div>
+
+    <!-- Test Failure Segregation -->
+    <div class="card center">
+      <h3>Test Failure Segregation</h3>
+      <div class="pie-chart">
+        <div class="slice server">Server Error 33.33%</div>
+        <div class="slice data">Data Issue 33.33%</div>
+        <div class="slice genuine">Genuine Issue 33.33%</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Test Data Table -->
+  <div class="table-container">
+    <h3>Test Data Table</h3>
+    <button class="btn export">Export</button>
+    <table>
+      <thead>
+        <tr>
+          <th>Status</th>
+          <th>Input Used</th>
+          <th>Error</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>PASSED</td>
+          <td>api - https://reqres.in/api/users</td>
+          <td>(empty)</td>
+        </tr>
+        <tr>
+          <td>CANCEL</td>
+          <td>api - https://reqres.in/api/users</td>
+          <td>(empty)</td>
+        </tr>
+        <tr>
+          <td>PASSED</td>
+          <td>api - https://reqres.in/api/users</td>
+          <td>(empty)</td>
+        </tr>
+        <tr>
+          <td>CANCEL</td>
+          <td>api - https://reqres.in/api/users</td>
+          <td>(empty)</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</div>

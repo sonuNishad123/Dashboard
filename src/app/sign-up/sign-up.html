@@ -1,0 +1,49 @@
+<div class="container">
+  <!-- Left Side -->
+  <div class="welcome-section">
+    <h1>Welcome Page</h1>
+    <p>Create Your New Account</p>
+  </div>
+
+  <!-- Right Side -->
+  <div class="form-section">
+    <h2>Hello !</h2>
+    <h3 class="highlight">Join Us Today</h3>
+    <p><b>Sign Up</b> Your Account</p>
+
+    <form (ngSubmit)="onSignUp()" #signUpForm="ngForm">
+      <label>Email Address</label>
+      <input
+        type="email"
+        [(ngModel)]="email"
+        name="email"
+        required
+        placeholder="Enter your email"
+      />
+
+      <label>Password</label>
+      <input
+        type="password"
+        [(ngModel)]="password"
+        name="password"
+        required
+        placeholder="Enter your password"
+      />
+
+      <label>Confirm Password</label>
+      <input
+        type="password"
+        [(ngModel)]="confirmPassword"
+        name="confirmPassword"
+        required
+        placeholder="Confirm your password"
+      />
+
+      <button type="submit" [disabled]="!signUpForm.form.valid">
+        <a routerLink="/login">Sign Up</a>
+      </button>
+    </form>
+
+    <p class="bottom-text">Already have an account? <a routerLink="/login">Login</a></p>
+  </div>
+</div>
